@@ -26,9 +26,6 @@ export default async function Home() {
   const videos = state.gameplayVideos || [];
   const gallery = state.galleryImages || [];
   const heroImage = mediaUrl(settings.heroBackground) || "/assets/last-of-us-part-i-4k-wide.jpg";
-  const shortVideos = videos.filter((video: any) => video.category === "Shorts").slice(0, 3);
-  const regularVideos = videos.filter((video: any) => video.category !== "Shorts").slice(0, 2);
-  const visibleVideos = [...shortVideos, ...regularVideos];
   const achievementCount = games.reduce((total: number, game: any) =>
     total + (Array.isArray(game.achievements) ? game.achievements.length : 0), 0);
 
@@ -101,13 +98,13 @@ export default async function Home() {
         <section className="section gameplay-section" id="gameplay-library">
           <div className="section-heading"><p className="eyebrow"><span className="eyebrow-line"></span> 04 / THE HIGHLIGHTS</p><h2>Play it back.</h2><p className="gameplay-intro">The close calls, clutch plays and moments worth another look.</p></div>
           <div className="video-grid">
-            {visibleVideos.map((video: any) => {
+            {videos.map((video: any, index: number) => {
               const videoId = youtubeId(video.youtubeUrl);
               return (
               <article className="video-card" key={video.id}>
                 {video.youtubeUrl ? (
                   <a className="video-thumb" href={video.youtubeUrl} target="_blank" rel="noopener noreferrer" aria-label={`Play ${video.title}`}>
-                    {videoId ? <img src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`} alt="" loading="eager" decoding="async" /> : null}
+                    {videoId ? <img src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`} alt="" loading={index < 4 ? "eager" : "lazy"} decoding="async" /> : null}
                     <span className="video-play">▶</span>
                   </a>
                 ) : null}

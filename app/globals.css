@@ -1309,6 +1309,8 @@ img { display: block; max-width: 100%; }
 .game-detail-video-copy { padding: 14px; display: flex; flex-direction: column; gap: 4px; }
 .game-detail-video-copy em { font-style: normal; font-size: 11px; font-weight: 700; color: var(--gold-light); }
 .game-detail-back-link { display: inline-block; margin-top: 28px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: var(--apple-white); }
+.game-page-nav { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin-left: auto; }
+.game-page-back { min-height: 40px; display: inline-flex; align-items: center; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; white-space: nowrap; }
 
 /* ── ADMIN & LOGIN ── */
 .login-page, .not-found-page { min-height: 100vh; display: flex; flex-direction: column; }
@@ -1663,6 +1665,8 @@ body.admin-mode > .site-footer { display: none !important; }
   .login-header {
     padding: 18px 16px;
   }
+  .game-page-nav { gap: 6px; }
+  .game-page-back { min-height: 38px; padding: 0 9px; font-size: 9px; letter-spacing: 0.04em; }
   .login-main {
     padding: 24px 16px 40px;
   }

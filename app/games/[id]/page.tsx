@@ -2,6 +2,18 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getSiteState, mediaUrl } from "@/lib/site";
 
+function youtubeId(value: unknown) {
+  try {
+    const url = new URL(String(value || ""));
+    if (url.hostname.includes("youtu.be")) return url.pathname.slice(1).split("/")[0];
+    if (url.pathname.startsWith("/shorts/")) return url.pathname.split("/")[2];
+    if (url.pathname.startsWith("/embed/")) return url.pathname.split("/")[2];
+    return url.searchParams.get("v") || "";
+  } catch {
+    return "";
+  }
+}
+
 export default async function GamePage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const state = await getSiteState();
@@ -14,7 +26,7 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
 
   return (
     <>
-      <header className="site-header"><Link className="brand header-brand" href="/"><span>Welcome</span><b>Jerry</b></Link><nav className="game-page-nav"><Link href="/#games">BACK TO COLLECTION ↗</Link><Link className="admin-link" href="/admin/login">ADMIN</Link></nav></header>
+      <header className="site-header"><Link className="brand header-brand" href="/"><span>Welcome</span><b>Jerry</b></Link><nav className="game-page-nav" aria-label="Game navigation"><Link className="game-page-back" href="/#games">← COLLECTION</Link><Link className="admin-link" href="/admin/login">ADMIN</Link></nav></header>
       <main id="main">
         <section className="game-detail-hero">
           {image ? <div className="game-detail-backdrop"><img src={image} alt="" /></div> : null}
@@ -35,7 +47,13 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
             <article className="game-personal-card"><h2>Gaming experience</h2><p>{game.experience || "Personal gaming notes have not been added yet."}</p></article>
             <article className="game-personal-card"><h2>Achievements</h2>{game.achievements?.length ? <ul>{game.achievements.map((item: string, index: number) => <li key={index}>{item}</li>)}</ul> : <p>No personal achievements have been added yet.</p>}</article>
           </div>
-          {videos.length ? <div className="game-detail-video-grid">{videos.map((video: any) => <a className="game-detail-video" key={video.id} href={video.youtubeUrl} target="_blank" rel="noopener noreferrer"><div className="game-detail-video-copy"><em>{video.category}</em><strong>{video.title}</strong></div></a>)}</div> : null}
+          {videos.length ? <div className="game-detail-video-grid">{videos.map((video: any) => {
+            const videoId = youtubeId(video.youtubeUrl);
+            return <a className="game-detail-video" key={video.id} href={video.youtubeUrl} target="_blank" rel="noopener noreferrer" aria-label={`Play ${video.title}`}>
+              {videoId ? <div className="video-thumb"><img src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" /><span className="video-play" aria-hidden="true">▶</span></div> : null}
+              <div className="game-detail-video-copy"><em>{video.category}</em><strong>{video.title}</strong></div>
+            </a>;
+          })}</div> : null}
           <Link className="game-detail-back-link" href="/#games">← BACK TO THE COLLECTION</Link>
         </section>
       </main>
