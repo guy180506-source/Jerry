@@ -34,3 +34,7 @@ revoke all on public.contact_messages from anon, authenticated;
 grant all on public.jerry_site_state to service_role;
 grant all on public.subscribers to service_role;
 grant all on public.contact_messages to service_role;
+
+insert into storage.buckets (id, name, public)
+values ('portfolio', 'portfolio', true)
+on conflict (id) do update set public = true;

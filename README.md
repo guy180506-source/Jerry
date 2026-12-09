@@ -3,16 +3,16 @@
 A cinematic, responsive gaming portfolio with an editable profile, games, gameplay links, milestones, gallery, contact form, and password-protected studio.
 
 ## Run locally
-
-This workspace uses PHP, not Next.js. Install PHP with cURL and fileinfo enabled, then run:
+This workspace now uses Next.js and can be deployed directly to Vercel.
 
 ```bat
-php -S localhost:8000 router.php
+npm install
+npm run dev
 ```
 
-Open `http://localhost:8000`. The public site uses `data/db.json` when Supabase is not configured. Admin access stays disabled until `ADMIN_PASSWORD` is set in the server environment or `.env`. The admin ID defaults to `Jerry`; set `ADMIN_ID` to change it.
+Open `http://localhost:3000`. The public site uses `data/db.json` when Supabase is not configured. Admin access stays disabled until `ADMIN_PASSWORD` is set in the server environment or `.env.local`. The admin ID defaults to `Jerry`; set `ADMIN_ID` to change it.
 
-Copy `.env.example` to `.env`, replace the example values, and never commit `.env`. Use a unique, long administrator password. There is no default password.
+Copy `.env.example` to `.env.local`, replace the example values, and never commit `.env.local`. Use a unique, long administrator password and session secret.
 
 ## Supabase setup
 
@@ -38,7 +38,7 @@ The current PHP integration stores portfolio content as one JSONB state document
 
 ## Deployment notes
 
-This is not a Vercel/Next.js app. Deploy it to a PHP-capable host that supports PHP sessions, cURL, SimpleXML, fileinfo, writable image storage, and HTTPS. Apache deployments need `mod_rewrite` and the included `.htaccess` rules enabled. Keep `.env` outside version control, disable directory listing, and back up both the database and uploaded images.
+Deploy this repository to Vercel. Configure `SUPABASE_URL`, `SUPABASE_SECRET_KEY` or `SUPABASE_SERVICE_ROLE_KEY`, `ADMIN_ID`, `ADMIN_PASSWORD`, and `ADMIN_SESSION_SECRET` in Vercel Project Settings. Create the `portfolio` public Storage bucket in Supabase before using the studio uploader.
 
 ## Included experience
 
