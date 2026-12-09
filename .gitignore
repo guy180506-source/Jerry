@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+
+# PHP local/runtime files
+*.log
+.phpunit.result.cache
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

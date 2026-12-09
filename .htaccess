@@ -1,0 +1,18 @@
+Options -Indexes
+
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+
+RewriteEngine On
+RewriteRule ^(?:data|supabase)(?:/|$) - [F,L,NC]
+RewriteRule ^(?:api|index|admin|router)\.php$ - [L]
+RewriteRule ^admin/?$ admin.php [L,QSA]
+RewriteRule ^admin/login/?$ admin.php [L,QSA]
+RewriteRule ^games/([A-Za-z0-9][A-Za-z0-9-]{0,119})/?$ game.php?id=$1 [L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteRule ^ index.php [L,QSA]
