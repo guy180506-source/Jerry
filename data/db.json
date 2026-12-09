@@ -1,159 +1,417 @@
 {
-  "portfolioSchemaVersion": 5,
-  "featuredGameId": "last-of-us-part-i",
-  "activeProfileId": "jerry",
-  "profiles": [{
-    "id": "jerry",
-    "name": "Jerry",
-    "avatar": "assets/last-of-us-part-i-4k.jpg",
-    "bio": "A player drawn to worlds with a story to tell. This is a living archive of the games, moments and journeys that stay with me.",
-    "journey": "One story at a time",
-    "platform": "Details coming soon",
-    "favorites": "Discovering the next world",
-    "social": {
-      "instagram": "",
-      "youtube": "",
-      "discord": ""
+    "portfolioSchemaVersion": 5,
+    "featuredGameId": "last-of-us-part-i",
+    "activeProfileId": "jerry",
+    "profiles": [
+        {
+            "id": "jerry",
+            "name": "Jerry",
+            "avatar": "assets/last-of-us-part-i-4k.jpg",
+            "bio": "A player drawn to worlds with a story to tell. This is a living archive of the games, moments and journeys that stay with me.",
+            "journey": "One story at a time",
+            "platform": "Details coming soon",
+            "favorites": "Discovering the next world",
+            "social": {
+                "instagram": "",
+                "youtube": "",
+                "discord": ""
+            },
+            "myList": []
+        }
+    ],
+    "games": [
+        {
+            "id": "bgmi",
+            "title": "BGMI",
+            "genre": "Battle royale",
+            "genres": [
+                "Battle royale",
+                "Multiplayer"
+            ],
+            "status": "Playing daily",
+            "image": "assets/uploads/game-bgmi.png",
+            "description": "A tactical battle royale experience. Add a personal note about the moments and matches that matter to you.",
+            "developer": "KRAFTON",
+            "publisher": "KRAFTON"
+        },
+        {
+            "id": "valorant",
+            "title": "VALORANT",
+            "genre": "Tactical shooter",
+            "genres": [
+                "Tactical shooter",
+                "Multiplayer"
+            ],
+            "status": "Playing daily",
+            "image": "assets/uploads/valorant-logo.png",
+            "description": "A team-based tactical shooter featuring agent abilities.",
+            "developer": "Riot Games",
+            "publisher": "Riot Games",
+            "year": "2020"
+        },
+        {
+            "id": "x-men-origins-wolverine",
+            "title": "X-Men Origins: Wolverine",
+            "genre": "Action",
+            "genres": [
+                "Action",
+                "Hack and slash"
+            ],
+            "status": "Completed",
+            "image": "assets/uploads/game-x-men-origins-wolverine.png",
+            "description": "An action-packed hack-and-slash adventure that follows Wolverine through key events leading into the X-Men Origins story.",
+            "developer": "Raven Software",
+            "publisher": "Activision",
+            "year": "2009"
+        },
+        {
+            "id": "blox-fruits",
+            "title": "Blox Fruits (Roblox)",
+            "genre": "Adventure",
+            "genres": [
+                "Adventure",
+                "RPG",
+                "Multiplayer"
+            ],
+            "status": "Playing daily",
+            "image": "assets/images/roblox.png",
+            "description": "An adventure RPG played on Roblox, with exploration, quests, and multiplayer battles.",
+            "developer": "Gamer Robot Inc.",
+            "publisher": "Roblox"
+        },
+        {
+            "id": "gta-vi",
+            "title": "Grand Theft Auto V",
+            "genre": "Action-adventure",
+            "genres": [
+                "Action-adventure",
+                "Open world"
+            ],
+            "status": "Playing daily",
+            "image": "assets/uploads/game-gta-v.png",
+            "description": "An open-world action-adventure set in Los Santos. Add your own thoughts and play status from the admin studio.",
+            "developer": "Rockstar Games",
+            "publisher": "Rockstar Games"
+        },
+        {
+            "id": "ghost-of-tsushima",
+            "title": "Ghost of Tsushima",
+            "genre": "Action-adventure",
+            "genres": [
+                "Action-adventure",
+                "Open world"
+            ],
+            "status": "Playing daily",
+            "image": "assets/uploads/game-ghost-of-tsushima.png",
+            "description": "A samurai journey through a beautifully realized island. Add a personal note about your experience.",
+            "developer": "Sucker Punch Productions",
+            "publisher": "Sony Interactive Entertainment"
+        },
+        {
+            "id": "item-6d8cf74762ae5297b5b014ac",
+            "title": "Need for Speed™ Heat",
+            "genre": "Racing",
+            "genres": [
+                "Racing",
+                "Open world"
+            ],
+            "status": "Playing daily",
+            "image": "assets/uploads/need-for-speed-heat.png",
+            "description": "An open-world street racing game set in Palm City, with sanctioned daytime events and underground nighttime races.",
+            "developer": "Ghost Games",
+            "publisher": "Electronic Arts",
+            "eaAccountId": "MrJerry0008",
+            "achievements": [
+                "Don't Quit Your Day Job — Complete your first Daily Challenge",
+                "All For One — Reach max Crew Level with your Crew",
+                "Wrap It Up! — Customize a vehicle with a wrap",
+                "Humble Beginnings — Reach REP Level 2",
+                "Welcome to Palm City — Pick your first ride"
+            ]
+        },
+        {
+            "id": "last-of-us-part-i",
+            "title": "The Last of Us Part I",
+            "genre": "Action-adventure",
+            "genres": [
+                "Action-adventure",
+                "Survival"
+            ],
+            "status": "Playing daily",
+            "image": "assets/last-of-us-part-i-4k-wide.jpg",
+            "description": "A single-player action-adventure survival game developed by Naughty Dog and published by Sony Interactive Entertainment.",
+            "developer": "Naughty Dog",
+            "publisher": "Sony Interactive Entertainment"
+        }
+    ],
+    "gameplayVideos": [
+        {
+            "id": "youtube-HuiYoYJ2n2g",
+            "title": "Easy 1v3 in Erangel 😈 | BGMI Clutch!    #BGMI #1v3Clutch #Erangel #BGMIShorts #JerryOP",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/HuiYoYJ2n2g",
+            "thumbnail": "https://i.ytimg.com/vi/HuiYoYJ2n2g/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "bgmi",
+            "featured": false,
+            "publishedAt": "2026-10-11T09:09:50+00:00",
+            "youtubeVideoId": "HuiYoYJ2n2g",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-o7-TpZaNcDY",
+            "title": "Jonny Nade 👑 | Unstoppable Gaming#JonnyNade #BGMI #GamingShorts #OPGameplay #ProPlayer#YouTubeSho",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/o7-TpZaNcDY",
+            "thumbnail": "https://i.ytimg.com/vi/o7-TpZaNcDY/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "bgmi",
+            "featured": false,
+            "publishedAt": "2026-10-09T04:24:41+00:00",
+            "youtubeVideoId": "o7-TpZaNcDY",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-OyVUJdDvqK4",
+            "title": "💀 INSANE KILLS in ERANGEL EVENT! | BGMI#BGMI #Erangel #VampireEvent #Gaming #Gameplay",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/OyVUJdDvqK4",
+            "thumbnail": "https://i.ytimg.com/vi/OyVUJdDvqK4/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "bgmi",
+            "featured": false,
+            "publishedAt": "2026-10-07T04:07:56+00:00",
+            "youtubeVideoId": "OyVUJdDvqK4",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-7kW1SNG-5Vs",
+            "title": "They Thought I Was Easy… 💀 | 1V3 #PUBG #1v3 #Erangel #Clutch #Gaming#PUBGMobile #1v3Clutch #Era",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/7kW1SNG-5Vs",
+            "thumbnail": "https://i.ytimg.com/vi/7kW1SNG-5Vs/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "bgmi",
+            "featured": false,
+            "publishedAt": "2026-10-05T08:58:53+00:00",
+            "youtubeVideoId": "7kW1SNG-5Vs",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-A2M8AFQTyzU",
+            "title": "🧛‍♂️ VAMPIRE MODE IS INSANE! 😱🔥 | BGMI Erangel Gameplay #BGMI #Erangel #Vampire #Gami",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/A2M8AFQTyzU",
+            "thumbnail": "https://i.ytimg.com/vi/A2M8AFQTyzU/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "bgmi",
+            "featured": false,
+            "publishedAt": "2026-10-04T13:49:37+00:00",
+            "youtubeVideoId": "A2M8AFQTyzU",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-SH63HMRDfZ4",
+            "title": "4WINGS Tournament 🔥 Clutch Gameplay! 🏆 | Insane Moments 😱 #Shorts #4WINGSTournament #Gaming",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/SH63HMRDfZ4",
+            "thumbnail": "https://i.ytimg.com/vi/SH63HMRDfZ4/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "",
+            "featured": false,
+            "publishedAt": "2026-09-26T08:53:34+00:00",
+            "youtubeVideoId": "SH63HMRDfZ4",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-NT3s1K2Hqzk",
+            "title": "Livik went crazy! 🔥#BGMIIndia #Livik #BGMIGameplay #GamingShorts #BattlegroundsMobileIndia #Short",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/NT3s1K2Hqzk",
+            "thumbnail": "https://i.ytimg.com/vi/NT3s1K2Hqzk/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "bgmi",
+            "featured": false,
+            "publishedAt": "2026-09-24T12:30:35+00:00",
+            "youtubeVideoId": "NT3s1K2Hqzk",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-Nb1hICg-54s",
+            "title": "ROBLOX BLOX FRUITS 🔥 The Ultimate Adventure Begins! | Gameplay",
+            "description": "Welcome to Blox Fruits! 🌊⚔️\nIn this gameplay, we jump into the world of Roblox Blox Fruits and take on exciting battles, powerful abilities, enemies, and epic adventures! 🔥🐉\n\nWatch till the end for some intense gameplay moments! 💥\n\n🎮 Game: Roblox – Blox Fruits\n🎥 Channel: JERRY_OP\n\nIf you enjoyed the video:\n👍 Like\n💬 Comment\n🔔 Subscribe to JERRY_OP for more gaming content!\n\n#Roblox #BloxFruits #RobloxGaming #BloxFruitsGameplay #Gaming #JERRY_OP #RobloxIndia #BloxFruitsIndia #Gameplay #RobloxGameplay",
+            "youtubeUrl": "https://www.youtube.com/watch?v=Nb1hICg-54s",
+            "thumbnail": "https://i.ytimg.com/vi/Nb1hICg-54s/hqdefault.jpg",
+            "category": "Gameplay",
+            "gameId": "blox-fruits",
+            "featured": false,
+            "publishedAt": "2026-09-21T22:38:12+00:00",
+            "youtubeVideoId": "Nb1hICg-54s",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "x-men-origins-wolverine-gameplay",
+            "title": "X-Men Origins: Wolverine Gameplay | Part 1 – The Beginning!",
+            "description": "🔥 X-MEN ORIGINS: WOLVERINE – GAMEPLAY | PART 1 🔥\n\nWelcome to the first part of my X-Men Origins: Wolverine gameplay! 🐺⚡\n\nIn this episode, we begin Wolverine’s action-packed journey filled with intense fights, powerful abilities, enemies, and cinematic moments.\n\n🎮 Game: X-Men Origins: Wolverine\n🎬 Part: 1\n🐺 Character: Wolverine\n🔥 Gameplay: Full Action & Story\n\nIf you enjoy Wolverine and superhero gaming content, make sure to:\n👍 Like the video\n💬 Comment your favorite Wolverine moment\n🔔 Subscribe for the next part\n\nMore gameplay coming soon! ⚡🐺\n\n#XMenOriginsWolverine #Wolverine #WolverineGameplay #XMen #Gameplay #Gaming #Part1 #MarvelGames #YouTubeGaming",
+            "youtubeUrl": "https://www.youtube.com/watch?v=DnWUe5IdMwk",
+            "thumbnail": "https://i.ytimg.com/vi/DnWUe5IdMwk/hqdefault.jpg",
+            "category": "Gameplay",
+            "featured": false,
+            "gameId": "x-men-origins-wolverine",
+            "publishedAt": "2026-09-21T04:30:15+00:00",
+            "youtubeVideoId": "DnWUe5IdMwk",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-r7m9D642Fj4",
+            "title": "impossible 🍷🗿 #bgmi #americanindianmovement #pubgmobile #trendingshorts",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/r7m9D642Fj4",
+            "thumbnail": "https://i.ytimg.com/vi/r7m9D642Fj4/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "bgmi",
+            "featured": false,
+            "publishedAt": "2026-01-28T05:00:00+00:00",
+            "youtubeVideoId": "r7m9D642Fj4",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-D8On4rjEC3c",
+            "title": "livik map Gameplay 🎯🎮 #bgmi #pubgmobile #trendingshorts #jonathangaming #faithplays #mrcybersq",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/D8On4rjEC3c",
+            "thumbnail": "https://i.ytimg.com/vi/D8On4rjEC3c/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "bgmi",
+            "featured": false,
+            "publishedAt": "2026-01-26T13:00:36+00:00",
+            "youtubeVideoId": "D8On4rjEC3c",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-gLTGuExOUM0",
+            "title": "1v4 EASY 😈 | One Man Army#shorts #ytshorts #gamingshorts #viralshorts #reelsindia#1v4 #clutch",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/gLTGuExOUM0",
+            "thumbnail": "https://i.ytimg.com/vi/gLTGuExOUM0/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "",
+            "featured": false,
+            "publishedAt": "2026-01-25T10:30:00+00:00",
+            "youtubeVideoId": "gLTGuExOUM0",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-3wXBnpvpftc",
+            "title": "“No camp. No fear. Just rush.” ⚡#RushGameplay #RushMode #GamingReels #ClutchPlays#ProGamer #BG",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/3wXBnpvpftc",
+            "thumbnail": "https://i.ytimg.com/vi/3wXBnpvpftc/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "",
+            "featured": false,
+            "publishedAt": "2026-01-24T14:41:06+00:00",
+            "youtubeVideoId": "3wXBnpvpftc",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-wu4KxCgP46M",
+            "title": "Face to face? Shotgun decides 💥 #Shotgun#ShotgunKills#BGMI #PUBGM#BGMIReels#GamingReels#RushGamep",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/wu4KxCgP46M",
+            "thumbnail": "https://i.ytimg.com/vi/wu4KxCgP46M/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "bgmi",
+            "featured": false,
+            "publishedAt": "2026-01-21T08:36:57+00:00",
+            "youtubeVideoId": "wu4KxCgP46M",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        },
+        {
+            "id": "youtube-uGLbhmGGTNg",
+            "title": "valorant ACE Movement ❤️🔥#valorantclips #valorantgameplay #valorantindia",
+            "description": "",
+            "youtubeUrl": "https://www.youtube.com/shorts/uGLbhmGGTNg",
+            "thumbnail": "https://i.ytimg.com/vi/uGLbhmGGTNg/hqdefault.jpg",
+            "category": "Shorts",
+            "gameId": "valorant",
+            "featured": false,
+            "publishedAt": "2026-01-19T09:46:39+00:00",
+            "youtubeVideoId": "uGLbhmGGTNg",
+            "source": "youtube-channel",
+            "youtubeMetadataVersion": 4
+        }
+    ],
+    "achievements": [
+        {
+            "id": "games-played",
+            "title": "Games played",
+            "value": "",
+            "detail": ""
+        },
+        {
+            "id": "gameplay-videos",
+            "title": "Gameplay videos",
+            "value": "",
+            "detail": ""
+        },
+        {
+            "id": "achievements",
+            "title": "Achievements",
+            "value": "",
+            "detail": ""
+        },
+        {
+            "id": "gaming-experience-years",
+            "title": "Gaming experience",
+            "value": "3+ Years",
+            "detail": "Across competitive FPS, battle royale, and story-driven worlds."
+        }
+    ],
+    "galleryImages": [
+        {
+            "id": "last-of-us-artwork",
+            "title": "The Last of Us Part I",
+            "category": "Game worlds",
+            "image": "assets/last-of-us-part-i-4k-wide.jpg"
+        },
+        {
+            "id": "x-men-origins-wolverine-skydiving",
+            "title": "X-Men Origins: Wolverine — Skydiving",
+            "category": "Game worlds",
+            "image": "assets/uploads/x-men-origins-wolverine-skydiving.png"
+        }
+    ],
+    "websiteSettings": {
+        "heroBackground": "assets/last-of-us-part-i-4k-wide.jpg",
+        "youtubeChannel": "https://www.youtube.com/@JerryOp_Playzz",
+        "seoTitle": "JERRY — Beyond the Game",
+        "seoDescription": "Gaming is not just a passion. It is an experience. Step into Jerry's world."
     },
-    "myList": []
-  }],
-  "games": [
-    {
-      "id": "bgmi",
-      "title": "BGMI",
-      "genre": "Battle royale",
-      "genres": ["Battle royale", "Multiplayer"],
-      "status": "Playing daily",
-      "image": "assets/uploads/game-bgmi.png",
-      "description": "A tactical battle royale experience. Add a personal note about the moments and matches that matter to you.",
-      "developer": "KRAFTON",
-      "publisher": "KRAFTON"
+    "subscribers": [],
+    "contactMessages": [],
+    "activityLogs": [],
+    "youtubeSync": {
+        "channelId": "UCX51xv0SHwG4IPtMH0LEvGQ",
+        "lastCheckedAt": 1796813514,
+        "deletedVideoIds": [],
+        "deletedGameIds": [],
+        "lastSuccessAt": 1796813514
     },
-    {
-      "id": "valorant",
-      "title": "VALORANT",
-      "genre": "Tactical shooter",
-      "genres": ["Tactical shooter", "Multiplayer"],
-      "status": "Playing daily",
-      "image": "assets/uploads/valorant-logo.png",
-      "description": "A team-based tactical shooter featuring agent abilities.",
-      "developer": "Riot Games",
-      "publisher": "Riot Games",
-      "year": "2020"
-    },
-    {
-      "id": "x-men-origins-wolverine",
-      "title": "X-Men Origins: Wolverine",
-      "genre": "Action",
-      "genres": ["Action", "Hack and slash"],
-      "status": "Completed",
-      "image": "assets/uploads/game-x-men-origins-wolverine.png",
-      "description": "An action-packed hack-and-slash adventure that follows Wolverine through key events leading into the X-Men Origins story.",
-      "developer": "Raven Software",
-      "publisher": "Activision",
-      "year": "2009"
-    },
-    {
-      "id": "blox-fruits",
-      "title": "Blox Fruits (Roblox)",
-      "genre": "Adventure",
-      "genres": ["Adventure", "RPG", "Multiplayer"],
-      "status": "Playing daily",
-      "image": "assets/images/roblox.png",
-      "description": "An adventure RPG played on Roblox, with exploration, quests, and multiplayer battles.",
-      "developer": "Gamer Robot Inc.",
-      "publisher": "Roblox"
-    },
-    {
-      "id": "gta-vi",
-      "title": "Grand Theft Auto V",
-      "genre": "Action-adventure",
-      "genres": ["Action-adventure", "Open world"],
-      "status": "Playing daily",
-      "image": "assets/uploads/game-gta-v.png",
-      "description": "An open-world action-adventure set in Los Santos. Add your own thoughts and play status from the admin studio.",
-      "developer": "Rockstar Games",
-      "publisher": "Rockstar Games"
-    },
-    {
-      "id": "ghost-of-tsushima",
-      "title": "Ghost of Tsushima",
-      "genre": "Action-adventure",
-      "genres": ["Action-adventure", "Open world"],
-      "status": "Playing daily",
-      "image": "assets/uploads/game-ghost-of-tsushima.png",
-      "description": "A samurai journey through a beautifully realized island. Add a personal note about your experience.",
-      "developer": "Sucker Punch Productions",
-      "publisher": "Sony Interactive Entertainment"
-    },
-    {
-      "id": "item-6d8cf74762ae5297b5b014ac",
-      "title": "Need for Speed™ Heat",
-      "genre": "Racing",
-      "genres": ["Racing", "Open world"],
-      "status": "Playing daily",
-      "image": "assets/uploads/need-for-speed-heat.png",
-      "description": "An open-world street racing game set in Palm City, with sanctioned daytime events and underground nighttime races.",
-      "developer": "Ghost Games",
-      "publisher": "Electronic Arts",
-      "eaAccountId": "MrJerry0008",
-      "achievements": [
-        "Don't Quit Your Day Job — Complete your first Daily Challenge",
-        "All For One — Reach max Crew Level with your Crew",
-        "Wrap It Up! — Customize a vehicle with a wrap",
-        "Humble Beginnings — Reach REP Level 2",
-        "Welcome to Palm City — Pick your first ride"
-      ]
-    },
-    {
-      "id": "last-of-us-part-i",
-      "title": "The Last of Us Part I",
-      "genre": "Action-adventure",
-      "genres": ["Action-adventure", "Survival"],
-      "status": "Playing daily",
-      "image": "assets/last-of-us-part-i-4k-wide.jpg",
-      "description": "A single-player action-adventure survival game developed by Naughty Dog and published by Sony Interactive Entertainment.",
-      "developer": "Naughty Dog",
-      "publisher": "Sony Interactive Entertainment"
-    }
-  ],
-  "gameplayVideos": [
-    {
-      "id": "x-men-origins-wolverine-gameplay",
-      "title": "X-Men Origins: Wolverine Gameplay",
-      "description": "Gameplay video for X-Men Origins: Wolverine.",
-      "youtubeUrl": "https://youtu.be/DnWUe5IdMwk",
-      "thumbnail": "",
-      "category": "Gameplay",
-      "featured": false
-    }
-  ],
-  "achievements": [
-    {"id": "games-played", "title": "Games played", "value": "", "detail": ""},
-    {"id": "gameplay-videos", "title": "Gameplay videos", "value": "", "detail": ""},
-    {"id": "achievements", "title": "Achievements", "value": "", "detail": ""},
-    {"id": "gaming-experience-years", "title": "Gaming experience", "value": "3+ Years", "detail": "Across competitive FPS, battle royale, and story-driven worlds."}
-  ],
-  "galleryImages": [
-    {
-      "id": "last-of-us-artwork",
-      "title": "The Last of Us Part I",
-      "category": "Game worlds",
-      "image": "assets/last-of-us-part-i-4k-wide.jpg"
-    },
-    {
-      "id": "x-men-origins-wolverine-skydiving",
-      "title": "X-Men Origins: Wolverine — Skydiving",
-      "category": "Game worlds",
-      "image": "assets/uploads/x-men-origins-wolverine-skydiving.png"
-    }
-  ],
-  "websiteSettings": {
-    "heroBackground": "assets/last-of-us-part-i-4k-wide.jpg",
-    "youtubeChannel": "https://www.youtube.com/@JerryOp_Playzz",
-    "seoTitle": "JERRY — Beyond the Game",
-    "seoDescription": "Gaming is not just a passion. It is an experience. Step into Jerry's world."
-  },
-  "subscribers": [],
-  "contactMessages": []
+    "gameStatusUpdateVersion": 1,
+    "needForSpeedHeatAchievementVersion": 1
 }

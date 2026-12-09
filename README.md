@@ -17,11 +17,11 @@ Copy `.env.example` to `.env.local`, replace the example values, and never commi
 ## Supabase setup
 
 1. Run [`supabase/migrations/202612040001_initial.sql`](supabase/migrations/202612040001_initial.sql) in the Supabase SQL editor.
-2. Set `SUPABASE_URL` and a server-only `SUPABASE_SECRET_KEY` in `.env`.
+2. Set `SUPABASE_URL` and a server-only `SUPABASE_SECRET_KEY` in `.env.local`.
 3. Configure `ADMIN_ID` and `ADMIN_PASSWORD` separately. The password stays server-side; the login requires both the ID and password.
-4. Restart PHP. The first request imports the initial public content into `jerry_site_state`; public writes are not granted by the migration's RLS policies.
+4. Restart the Next.js server after changing environment variables.
 
-The current PHP integration stores portfolio content as one JSONB state document and stores contact messages in the existing table. It does **not** use Supabase Auth or the normalized `profiles`, `games`, `gameplay_videos`, and `gallery_images` tables requested in the original product brief. The admin is protected by a PHP session and a server-configured password; deploy only behind HTTPS and a PHP host you control.
+The Next.js integration stores portfolio content as one JSONB state document and contact messages in Supabase. Public content falls back to `data/db.json` when Supabase is not configured. The studio uses a signed HTTP-only cookie and server-only environment credentials.
 
 ## Studio and media
 
@@ -32,8 +32,8 @@ The current PHP integration stores portfolio content as one JSONB state document
 - Game detail pages show up to three matching Shorts and two regular videos, your saved gaming-experience notes, and achievements. Add or edit a game's personal notes and achievements in Studio; enter achievements you have actually earned.
 - Gameplay videos from the channel are linked to games when their title or description identifies the game. Manually added videos can be linked to a game in Studio. Homepage milestones count saved play statuses, videos, and entered personal notes without inventing achievements.
 - The configured YouTube channel's public RSS feed is checked on page load and every five minutes while the portfolio is open. New uploads and Shorts are imported automatically; admin-deleted channel videos and games are not re-added.
-- Images can be referenced by an HTTPS URL or uploaded to `assets/uploads`. Uploads are limited to JPEG, PNG, WebP and GIF, up to 5 MB each. The PHP process must be allowed to write to `assets`.
-- Uploaded files use the web host's local filesystem. They are not written to Supabase Storage; use persistent server storage/backups for production.
+- Images can be referenced by an HTTPS URL or uploaded through the private studio.
+- Uploads are limited to JPEG, PNG, WebP and GIF, up to 5 MB each, and are stored in the public Supabase `portfolio` Storage bucket.
 - Visitor analytics are not configured, so the dashboard does not invent visitor counts. The milestones section shows games played, gameplay videos, recorded achievements, and gaming experience.
 
 ## Deployment notes
