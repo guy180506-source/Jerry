@@ -1,8 +1,21 @@
 import Link from "next/link";
 import { getSiteState, mediaUrl } from "@/lib/site";
+import MobileHeader from "./components/mobile-header";
 
 function escapeText(value: unknown) {
   return String(value ?? "");
+}
+
+function youtubeId(value: unknown) {
+  try {
+    const url = new URL(String(value || ""));
+    if (url.hostname.includes("youtu.be")) return url.pathname.slice(1).split("/")[0];
+    if (url.pathname.startsWith("/shorts/")) return url.pathname.split("/")[2];
+    if (url.pathname.startsWith("/embed/")) return url.pathname.split("/")[2];
+    return url.searchParams.get("v") || "";
+  } catch {
+    return "";
+  }
 }
 
 export default async function Home() {
@@ -13,24 +26,19 @@ export default async function Home() {
   const videos = state.gameplayVideos || [];
   const gallery = state.galleryImages || [];
   const heroImage = mediaUrl(settings.heroBackground) || "/assets/last-of-us-part-i-4k-wide.jpg";
+  const shortVideos = videos.filter((video: any) => video.category === "Shorts").slice(0, 3);
+  const regularVideos = videos.filter((video: any) => video.category !== "Shorts").slice(0, 2);
+  const visibleVideos = [...shortVideos, ...regularVideos];
+  const achievementCount = games.reduce((total: number, game: any) =>
+    total + (Array.isArray(game.achievements) ? game.achievements.length : 0), 0);
 
   return (
     <>
       <a className="skip-link" href="#main">Skip to content</a>
-      <header className="site-header" id="top">
-        <Link className="brand header-brand" href="/" aria-label="Welcome Jerry home"><span>Welcome</span><b>Jerry</b></Link>
-        <nav className="main-nav" aria-label="Main navigation">
-          <a href="#about">About</a><a href="#games">Games</a><a href="#gameplay-library">Gameplay</a>
-          <a href="#achievements">Achievements</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
-        </nav>
-        <div className="header-actions">
-          <Link className="player-profile-link" href="#about">
-            <img src={mediaUrl(profile.avatar) || "/assets/last-of-us-part-i-4k.jpg"} alt="" width={30} height={30} />
-            <span>{escapeText(profile.name || "Jerry")}</span>
-          </Link>
-          <Link className="admin-link" href="/admin/login">ADMIN <span aria-hidden="true">↗</span></Link>
-        </div>
-      </header>
+      <MobileHeader
+        name={escapeText(profile.name || "Jerry")}
+        avatar={mediaUrl(profile.avatar) || "/assets/last-of-us-part-i-4k.jpg"}
+      />
 
       <main id="main">
         <section className="hero" aria-labelledby="hero-title" style={{ "--hero-image": `url("${heroImage}")` } as React.CSSProperties}>
@@ -93,12 +101,20 @@ export default async function Home() {
         <section className="section gameplay-section" id="gameplay-library">
           <div className="section-heading"><p className="eyebrow"><span className="eyebrow-line"></span> 04 / THE HIGHLIGHTS</p><h2>Play it back.</h2><p className="gameplay-intro">The close calls, clutch plays and moments worth another look.</p></div>
           <div className="video-grid">
-            {videos.map((video: any) => (
+            {visibleVideos.map((video: any) => {
+              const videoId = youtubeId(video.youtubeUrl);
+              return (
               <article className="video-card" key={video.id}>
-                {video.youtubeUrl ? <a className="video-thumb" href={video.youtubeUrl} target="_blank" rel="noopener noreferrer"><span className="video-play">▶</span></a> : null}
+                {video.youtubeUrl ? (
+                  <a className="video-thumb" href={video.youtubeUrl} target="_blank" rel="noopener noreferrer" aria-label={`Play ${video.title}`}>
+                    {videoId ? <img src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`} alt="" loading="lazy" /> : null}
+                    <span className="video-play">▶</span>
+                  </a>
+                ) : null}
                 <div className="video-card-copy"><span>{escapeText(video.category || "Gameplay")}</span><h3>{escapeText(video.title)}</h3><p>{escapeText(video.description)}</p></div>
               </article>
-            ))}
+              );
+            })}
           </div>
         </section>
 
@@ -106,7 +122,10 @@ export default async function Home() {
           <div className="stats-inner">
             <div className="stats-heading"><p className="eyebrow"><span className="eyebrow-line"></span> 05 / MILESTONES</p><h2>Still writing<br /><em>the story.</em></h2></div>
             <div className="stats-grid">
-              {(state.achievements || []).map((item: any) => <article className="stat-card" key={item.id}><strong className="stat-value">{escapeText(item.value || "—")}</strong><span>{escapeText(item.title)}</span><p>{escapeText(item.detail)}</p></article>)}
+              <article className="stat-card"><strong className="stat-value">{games.length}</strong><span>GAMES PLAYED</span><p>Total games in the collection.</p></article>
+              <article className="stat-card"><strong className="stat-value">{videos.length}</strong><span>GAMEPLAY VIDEOS</span><p>Videos and Shorts in the gameplay library.</p></article>
+              <article className="stat-card"><strong className="stat-value">{achievementCount}</strong><span>ACHIEVEMENTS</span><p>Personal achievements recorded on game pages.</p></article>
+              <article className="stat-card"><strong className="stat-value">3+ Years</strong><span>GAMING EXPERIENCE</span><p>Across competitive FPS, battle royale, and story-driven worlds.</p></article>
             </div>
           </div>
         </section>
