@@ -1730,6 +1730,16 @@ body.admin-mode > .site-footer { display: none !important; }
 }
 
 @media (max-width: 600px) {
+  .menu-toggle span {
+    flex: 0 0 2px;
+    width: 16px;
+    height: 2px;
+  }
+  .feature-band .feature-image,
+  .feature-band .feature-copy {
+    opacity: 1;
+    transform: none;
+  }
   .site-header {
     padding-left: 14px;
     padding-right: 14px;

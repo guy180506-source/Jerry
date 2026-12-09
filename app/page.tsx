@@ -107,7 +107,7 @@ export default async function Home() {
               <article className="video-card" key={video.id}>
                 {video.youtubeUrl ? (
                   <a className="video-thumb" href={video.youtubeUrl} target="_blank" rel="noopener noreferrer" aria-label={`Play ${video.title}`}>
-                    {videoId ? <img src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`} alt="" loading="lazy" /> : null}
+                    {videoId ? <img src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`} alt="" loading="eager" decoding="async" /> : null}
                     <span className="video-play">▶</span>
                   </a>
                 ) : null}
